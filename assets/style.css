@@ -7,3 +7,14 @@
 
 .hero-service{margin-top:16px;font-size:14px;font-weight:600;line-height:1.9;color:var(--green);text-wrap:balance}
 @media(max-width:800px){.hero-service{font-size:14px;max-width:330px;margin-top:17px;line-height:1.9}}
+
+/* Purchase CTAs: soft halo, traveling highlight, and tactile feedback. */
+.purchase-button{position:relative;isolation:isolate;overflow:hidden;border:1px solid #ffffff30;font-weight:750;box-shadow:0 7px 20px #163f342b;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;animation:purchase-halo 3.6s ease-in-out infinite}
+.purchase-button::after{content:"";position:absolute;inset:-60% auto -60% -80%;width:45%;background:linear-gradient(90deg,transparent,#ffffff36,transparent);transform:skewX(-20deg);pointer-events:none;animation:purchase-shine 5.4s ease-in-out infinite}
+.purchase-button.light{border-color:#e7f5cf;box-shadow:0 7px 24px #00000026;animation-name:purchase-halo-light}
+@media(hover:hover){.purchase-button:hover{transform:translateY(-3px);filter:brightness(1.09);box-shadow:0 12px 28px #163f3445;animation:none}.purchase-button.light:hover{box-shadow:0 12px 28px #00000038}}
+.purchase-button:active{transform:translateY(1px) scale(.98)}
+@keyframes purchase-halo{0%,100%{box-shadow:0 7px 20px #163f342b,0 0 0 0 #40826720}55%{box-shadow:0 9px 25px #163f3438,0 0 0 7px #40826700}}
+@keyframes purchase-halo-light{0%,100%{box-shadow:0 7px 24px #00000026,0 0 0 0 #d7edb22e}55%{box-shadow:0 9px 28px #00000030,0 0 0 7px #d7edb200}}
+@keyframes purchase-shine{0%,65%{left:-80%}90%,100%{left:150%}}
+@media(prefers-reduced-motion:reduce){.purchase-button,.purchase-button::after{animation:none}.purchase-button::after{display:none}.purchase-button:hover,.purchase-button:active{transform:none}}
