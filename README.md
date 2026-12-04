@@ -39,8 +39,8 @@ SITE_URL=https://viaoffice.com npm run build
 
 ## 방문 통계
 
-Umami 스크립트: `http://5.104.86.91:9999/script.js`
+Umami 스크립트: `https://state.hera119.com/script.js`
 
-Website ID: `edc22a9f-7c4e-48c2-8b6e-7711351fb1e7`
+Website ID: `54bce316-caf5-4417-8167-8082d350d1ba`
 
-스크립트는 defer로 로드합니다. HTTPS 페이지에서는 HTTP 스크립트가 혼합 콘텐츠로 차단될 수 있으므로, 실제 운영 추적을 위해서는 HTTPS 추적 주소가 필요합니다.
+스크립트는 HTTPS 주소에서 defer로 로드합니다.
