@@ -39,8 +39,8 @@ SITE_URL=https://viaoffice.com npm run build
 
 ## 방문 통계
 
-Umami 스크립트: `https://state.hera119.com/script.js`
+Umami 스크립트: `https://herastate.lol/script.js`
 
-Website ID: `54bce316-caf5-4417-8167-8082d350d1ba`
+Website ID: `edc22a9f-7c4e-48c2-8b6e-7711351fb1e7`
 
 스크립트는 HTTPS 주소에서 defer로 로드합니다.
