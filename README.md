@@ -16,10 +16,10 @@ http://127.0.0.1:4173 에서 확인합니다.
 ## 운영 빌드
 
 ```sh
-SITE_URL=https://viaoffice.com npm run build
+SITE_URL=https://viagraoffice.com npm run build
 ```
 
-`dist/` 전체를 정적 호스팅에 배포합니다. 실제 도메인으로 canonical, og:url, sitemap.xml, robots.txt의 Sitemap이 생성됩니다. 도메인이 없으면 `npm run build`로 미리보기 파일만 생성합니다. 잘못된 도메인이 검색엔진에 전달되지 않도록 예시 도메인은 소스에 넣지 않았습니다.
+`dist/` 전체를 정적 호스팅에 배포합니다. 실제 도메인으로 canonical, og:url, sitemap.xml, robots.txt의 Sitemap이 생성됩니다. `npm run build`의 기본 운영 도메인은 `https://viagraoffice.com`입니다. 다른 운영 도메인을 사용할 경우 `SITE_URL`을 지정하세요. 원본과 빌드 결과 모두 대표 URL과 사이트맵을 포함합니다.
 
 ## 적용 사항
 
@@ -44,3 +44,7 @@ Umami 스크립트: `https://herastate.lol/script.js`
 Website ID: `edc22a9f-7c4e-48c2-8b6e-7711351fb1e7`
 
 스크립트는 HTTPS 주소에서 defer로 로드합니다.
+
+## SEO 반영 사항 (2026-12-05)
+
+제목, H1, 구매 안내 H2, FAQ 제목, 본문과 메타 설명에 `비아그라구매`를 반영했습니다. 제목 구분자는 하이픈으로 통일했습니다. 대표 URL·og:url·사이트맵·robots.txt는 `https://viagraoffice.com/`을 사용하며, 구매 및 브랜드 링크 4곳은 `https://seo.heramm.com`을 유지합니다. 외부 SEO 도구의 점수는 구글 순위 지표가 아니며, 사이트맵이나 robots.txt가 색인을 보장하지 않습니다.
